@@ -6,10 +6,22 @@ The BFQ (Big Friendly Queue) is a simple queuing system for TAs to use to help c
 Features:
 Our site allows Students and TAs to register for their class and login to view queues if they have an account.
 
+![](https://github.com/Lavanmark/BFQ/blob/master/ScreenShots/Login.png)
+
+![](https://github.com/Lavanmark/BFQ/blob/master/ScreenShots/Register.png)
+
 TAs have the ability to start and stop the queue, empty the queue, send messages to all students on the queue, remove students from the queue, and get the next available student for help. 
+
+![](https://github.com/Lavanmark/BFQ/blob/master/ScreenShots/TAonQueue.png)
+
+![](https://github.com/Lavanmark/BFQ/blob/master/ScreenShots/MessageSender.png)
+
 
 Students are allowed to add themselves to the queue and watch themselves progress through the queue until they are ultimately helped. They also can remove themselves from the queue and be notified of messages from the TAs.
 
+![](https://github.com/Lavanmark/BFQ/blob/master/ScreenShots/StudentEntry.png)
+
+![](https://github.com/Lavanmark/BFQ/blob/master/ScreenShots/OnQueue.png)
 
 Database Schema:
     name: String,
