@@ -1,4 +1,4 @@
-Welcome to the BFQ wiki!
+![](https://github.com/Lavanmark/BFQ/blob/master/ScreenShots/HomePage.png)Welcome to the BFQ wiki!
 
 Description of our Project:
 The BFQ (Big Friendly Queue) is a simple queuing system for TAs to use to help control student traffic. 
