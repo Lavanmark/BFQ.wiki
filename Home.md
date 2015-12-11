@@ -28,7 +28,6 @@ Students are allowed to add themselves to the queue and watch themselves progres
 ## Database Schema
 *     name: String,
 *     username: {type: String, index: true, unique: true},
-*     // index: true, unique: true
 *     password_hash: String,
 *     classkey: String,
 *     perm: Boolean, // true is ta, false is student
